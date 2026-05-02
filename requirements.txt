@@ -1,0 +1,8 @@
+pyTelegramBotAPI
+requests
+aiohttp
+python-dotenv
+pillow
+flask
+uvicorn
+gunicorn
